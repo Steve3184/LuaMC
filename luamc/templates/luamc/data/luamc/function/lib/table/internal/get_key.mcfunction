@@ -1,0 +1,2 @@
+$execute store success score #luamc luamc.flags.found_key run data modify storage luamc:vm data.Temp.Arith.A set from storage luamc:vm data.Temp.TableOp.Table.value[$(key)]
+$execute if score #luamc luamc.flags.found_key matches 1 run data modify storage luamc:vm data.Registers[$(dest_reg)] set from storage luamc:vm data.Temp.TableOp.Table.value[$(key)].v

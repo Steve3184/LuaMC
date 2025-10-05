@@ -1,0 +1,1 @@
+$execute store result storage luamc:vm data.Registers[$(base_reg)] set from storage luamc:vm data.Temp.ForLoop.Index
